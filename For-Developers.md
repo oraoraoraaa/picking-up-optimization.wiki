@@ -1,5 +1,7 @@
 # Contributing Guide
 
+> ![miku_banner](https://github.com/user-attachments/assets/20134045-e068-4d05-b6ba-582f0e8514a1)
+
 This document is for developers contributing to this repository.
 
 Please read this guide thoroughly as following this guide helps keep collaboration for everyone clean, safe, and review-friendly.
