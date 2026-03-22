@@ -23,20 +23,7 @@ Examples:
 - `refactor: simplify pickup candidate filtering`
 - `test: add unit tests for route estimator`
 
-## 2. Resource File Organization (Required)
-
-Store software resources (images, icons, banners, and similar assets) under the `Resource` directory.
-
-Use proper category folders. If no suitable folder exists, create one.
-
-Suggested structure:
-
-- `Resource/icons/`
-- `Resource/images/`
-- `Resource/banners/`
-- `Resource/docs/`
-
-## 3. Main Branch Protection (Required)
+## 2. Main Branch Protection (Required)
 
 Do not push directly to `main`.
 
@@ -54,7 +41,7 @@ Example branch naming:
 - `fix/amap-timeout-handling`
 - `docs/contributing-guide`
 
-## 4. Learn Git Basics (Required)
+## 3. Learn Git Basics (Required)
 
 Every contributor is responsible for learning essential Git and GitHub usage.
 
@@ -67,7 +54,7 @@ Minimum knowledge expected:
 - Resolving merge conflicts
 - Reading commit history
 
-## 5. Additional Reminders for New Developers
+## 4. Additional Reminders for New Developers
 
 - Keep pull requests small and focused on one purpose.
 - Write clear PR descriptions: what changed, why, and how to test.
@@ -80,7 +67,7 @@ Minimum knowledge expected:
 - Do not rewrite shared branch history unless your team approved it.
 - Read CI failure logs carefully and fix failures before requesting review.
 
-## 6. Quick Starter Workflow
+## 5. Quick Starter Workflow
 
 ### Visual Studio Code (Recommended)
 
